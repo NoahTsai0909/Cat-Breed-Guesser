@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Breed Clash</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <h1>Cat Breed Clash</h1>
+
+  <div id="instructions">
+    Guess the breed of the cat. Pick the correct answer!
+  </div>
+
+  <div id="game">
+    <img id="cat-image" src="" alt="Cat Image" />
+
+    <div id="options">
+      <button class="option-btn" id="option0"></button>
+      <button class="option-btn" id="option1"></button>
+      <button class="option-btn" id="option2"></button>
+      <button class="option-btn" id="option3"></button>
+    </div>
+
+    <div id="result"></div>
+    <div id="streak">Streak: 0</div>
+  </div>
+
+  <!-- DARK OVERLAY (hidden by default) -->
+  <div id="overlay">
+      <div id="overlay-box">
+        <div id="overlay-msg"></div>
+        <button id="play-again-btn">Play Again</button>
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
